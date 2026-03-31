@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Rodar Processing",
+      "type": "shell",
+      "command": "C:/Users/arthu/Documents/Java/AEDES/processing-4.3.3/processing-java.exe",
+      "args": [
+        "--sketch=${workspaceFolder}",
+        "--run"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

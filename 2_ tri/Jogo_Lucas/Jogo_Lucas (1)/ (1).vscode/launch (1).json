@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Rodar Processing (F5)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "C:/Users/arthu/Documents/Java/AEDES/processing-4.3.3/processing-java.exe",
+      "args": [
+        "--sketch=${workspaceFolder}",
+        "--run"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
+
